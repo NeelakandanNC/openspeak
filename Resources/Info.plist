@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Sat</string>
+    <key>CFBundleExecutable</key>
+    <string>Sat</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.openspeak.sat</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Sat</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Sat listens for the wake phrase "hey sat" and transcribes your speech locally with the on-device MOSS-Audio model. Audio never leaves your Mac.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Sat uses on-device speech recognition only to detect the wake phrase "hey sat". No transcripts are sent to Apple.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Sat uses Apple Events to register its global hotkey.</string>
+</dict>
+</plist>

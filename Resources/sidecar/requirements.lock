@@ -1,0 +1,7 @@
+mlx>=0.20.0
+mlx-lm>=0.20.0
+librosa>=0.10.2
+numpy>=1.26.0
+transformers>=4.44.0
+safetensors>=0.4.4
+huggingface_hub[hf_xet]>=0.25.0
